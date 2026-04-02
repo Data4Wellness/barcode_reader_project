@@ -1,0 +1,15 @@
+# ── Core UI ──────────────────────────────────────────────────────────────────
+PyQt6>=6.6.0
+
+# ── Data / Export (optional but recommended) ─────────────────────────────────
+pandas>=2.0.0          # Excel import/export in sales & reports screens
+openpyxl>=3.1.0        # pandas Excel engine
+
+# ── Barcode printing (optional) ───────────────────────────────────────────────
+reportlab>=4.0.0       # Code128 barcode generation in BarkodEkrani
+
+# ── Hardware (optional) ───────────────────────────────────────────────────────
+pyserial>=3.5          # Terazi (scale) serial communication
+
+# ── Build / packaging (dev only) ──────────────────────────────────────────────
+pyinstaller>=6.0.0     # Build standalone executable: pyinstaller ultrapos.spec
