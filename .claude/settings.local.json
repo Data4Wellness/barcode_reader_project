@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//Users/hilmi/Dev/barcode_reader_project/**)",
+      "Bash(done)"
+    ]
+  }
+}
